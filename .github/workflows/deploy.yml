@@ -26,4 +26,3 @@ jobs:
           exclude: |
             **/.git*
             **/.git*/**
-            .htaccess

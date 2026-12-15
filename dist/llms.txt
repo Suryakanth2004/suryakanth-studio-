@@ -1,0 +1,21 @@
+# Suryakanth R — Freelance Web & Software Studio
+
+> Freelance development studio of Suryakanth R: WordPress websites, custom Shopify & Liquid storefronts, full-stack software & APIs, and AI workflow automation.
+
+## Key Pages
+- [Studio Homepage](https://studio.suryakanth.in/): Client work, services, interactive software demos, FAQ, and project brief inquiry.
+- [Studio Homepage (Markdown)](https://studio.suryakanth.in/index.md): Token-efficient Markdown summary of freelance services and client case studies.
+- [Engineering Portfolio](https://suryakanth.in/): Full personal portfolio covering AI systems, embedded electronics, awards, and CV.
+
+## Services
+- Website design & development (WordPress, Elementor Pro, React)
+- Shopify & Liquid custom theme development and ongoing store care
+- Custom software & APIs (React, Node.js, Python)
+- AI tools & workflow automation
+- Website maintenance, speed optimization & malware recovery
+
+## Profiles & Contact
+- Email: suryakanth1011@gmail.com
+- Phone: +91 90808 08376
+- GitHub: https://github.com/Suryakanth2004
+- LinkedIn: https://www.linkedin.com/in/suryakanth-r-71b8541b9/

@@ -1,0 +1,43 @@
+{
+  "name": "suryakanth-studio",
+  "version": "1.0.0",
+  "endpoint": "https://studio.suryakanth.in/.well-known/mcp/server-card.json",
+  "serverInfo": {
+    "name": "suryakanth-studio",
+    "title": "Suryakanth R Freelance Studio",
+    "version": "1.0.0"
+  },
+  "description": "Freelance web development, Shopify, custom software, and AI automation services by Suryakanth R.",
+  "websiteUrl": "https://studio.suryakanth.in/",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://studio.suryakanth.in/"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_studio_services",
+      "description": "Retrieve Suryakanth R's freelance services, selected client sites, and contact information."
+    }
+  ],
+  "resources": [
+    {
+      "uri": "https://studio.suryakanth.in/llms.txt",
+      "name": "llms.txt",
+      "mimeType": "text/plain"
+    },
+    {
+      "uri": "https://studio.suryakanth.in/index.md",
+      "name": "Studio Homepage Markdown",
+      "mimeType": "text/markdown"
+    }
+  ]
+}
