@@ -1,0 +1,104 @@
+/* Desktop and shortcuts */
+#software{background:linear-gradient(#101120,#2d235c 60%,#e67374);position:relative;isolation:isolate;color:#fffcf7;scroll-margin-top:-30px}
+#skyline{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;z-index:-1;pointer-events:none}
+.desktop{display:grid;grid-template-columns:42% 51%;justify-content:space-between;align-items:center;padding:clamp(64px,6.6vw,104px) 0 clamp(135px,14vw,245px)}
+.launcher{align-self:start}
+#labTitle{font-size:clamp(2.8rem,5vw,4.95rem);white-space:nowrap}
+.deskNote{display:flex;align-items:center;gap:14px;font:400 clamp(1.55rem,2.1vw,2rem)/1 Pen,cursive;transform:rotate(-3deg);transform-origin:left;margin:26px 0 clamp(30px,3.4vw,60px);color:#ffcb9f}
+.deskNote svg{stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;width:2.5em;transform:translateY(.25em) rotate(16deg)}
+#shortcuts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.35vw,22px) 3%;margin-inline:-10px}
+#shortcuts button{position:relative;border-radius:9px;padding:12px 4px 10px;display:flex;align-items:center;flex-direction:column;gap:9px;border:1px solid transparent}
+#shortcuts button:hover{background:#aa9bff2e}
+#shortcuts button[aria-pressed=true]{background:linear-gradient(#ffc29628,#ff82492e);border:1px dashed #ffcca5}
+#shortcuts button[aria-pressed=true]:after{content:"";position:absolute;top:6%;right:6%;width:7px;height:7px;background:#ffad65;box-shadow:0 0 8px #ffac47}
+#shortcuts svg{width:clamp(53px,5.4vw,86px);max-width:78%;filter:drop-shadow(0 4px #0a081751);transition:transform .2s}
+#shortcuts button:hover svg{transform:translateY(-5px) rotate(-5deg)}
+#shortcuts button:active svg{transform:scale(.9)}
+#shortcuts span{font-size:clamp(.82rem,1.04vw,1rem);font-weight:700;letter-spacing:-.02em;line-height:1.14;text-shadow:0 2px 2px #111128,0 0 10px #111128;text-wrap:balance}
+#shortcuts button:focus-visible{outline-color:white}
+#appWindow{--night:#181622;background:#fffaf0;color:var(--night);border:3px solid var(--night);border-radius:13px;box-shadow:7px 8px 0 #130f2b,0 26px 45px #0e0b2f61;overflow:hidden;align-self:start;min-width:0}
+.titleBar{display:flex;align-items:center;gap:12px;background:var(--accent);border-bottom:3px solid var(--night);box-shadow:inset 0 2px #ffffff99,inset 0 -2px #1514231a;padding:7px 12px;font:700 .9rem/1.1 monospace;letter-spacing:-.025em}
+.titleBar i{flex:1;background:repeating-linear-gradient(#1b1325 0 1.5px,transparent 1.5px 4px);height:18px}
+#stamp{width:29px;display:flex}
+#appWindow button{display:flex;align-items:center;justify-content:center;font-weight:bold;letter-spacing:-.01em;background:#fffcf5;border:2px solid var(--night);border-radius:5px;box-shadow:2px 3px var(--night);padding:0 16px;min-height:40px;font-size:.93rem;transition:transform .2s,box-shadow .2s,background .2s}
+#appWindow .resetApp{min-height:30px;width:32px;padding:0;box-shadow:1px 2px var(--night);border-radius:4px}
+.resetApp svg{stroke-width:2.3;transition:.36s}
+.resetApp:hover svg{transform:rotate(-64deg)}
+#appWindow button:hover{transform:translate(-1px,-1px);background:white;box-shadow:3px 4px var(--night)}
+#appWindow button:active,#appWindow button[aria-pressed=true]{transform:translate(1px,2px);background:var(--accent);box-shadow:0 1px var(--night)}
+.inside{padding:clamp(20px,2.25vw,36px);display:flex;flex-direction:column;min-height:clamp(459px,34.5vw,536px)}
+#appName{font-size:clamp(1.85rem,2.56vw,2.65rem);line-height:1.09;letter-spacing:-.055em}
+#appDesc{color:#49434c;line-height:1.48;letter-spacing:-.013em;margin-top:12px;font-size:clamp(.965rem,1.18vw,1.12rem)}
+#playground{margin:clamp(20px,1.9vw,28px) 0;display:flex;flex-direction:column;gap:17px;align-items:flex-start;justify-content:center;flex:1}
+.contactSheet{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4%}
+.contactSheet img{width:100%;aspect-ratio:1.55;object-fit:cover;border:2px solid var(--night);border-radius:5px}
+.contactSheet span{min-height:2.5em;display:block;margin-top:6px;font:clamp(.72rem,.92vw,.89rem)/1.24 monospace;overflow-wrap:anywhere}
+.contactSheet .done span{color:#126047;font-weight:700}
+#appWindow #rename,#appWindow .advance{background:var(--accent);gap:9px;min-height:43px}
+#rename .icon{stroke-width:2}
+.appFoot{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:2px dotted #8c8079;padding-top:15px;font-size:clamp(.835rem,1.05vw,.96rem);line-height:1.35;letter-spacing:-.01em}
+.appFoot span{color:#554d55}
+.appFoot a{flex:none}
+.choices{display:flex;gap:12px;flex-wrap:wrap}
+.response{display:flex;align-items:center;gap:14px;width:100%;min-height:92px;border:2px solid var(--night);box-shadow:inset 2px 2px #15142324;background:white;padding:12px 16px;border-radius:6px;line-height:1.4}
+.response>svg{width:50px;flex:none}
+.journal small{display:block;margin-top:6px;font-weight:bold;color:#39648e}
+.flow{display:flex;gap:8px;justify-content:space-between;width:100%}
+.flow span{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;flex:1;font-size:.92rem;font-weight:bold}
+.flow b{border:2px solid var(--night);width:38px;line-height:34px;text-align:center;border-radius:50%;background:#f0eae1;z-index:1}
+.flow span:not(:last-child):after{content:"";height:3px;position:absolute;left:50%;width:calc(100% + 8px);top:18px;background:repeating-linear-gradient(90deg,#938799 0 5px,transparent 5px 8px)}
+.flow .passed:not(.now):after{background:var(--night)}
+.flow .passed b{background:var(--accent)}
+.flow .now b{box-shadow:2px 2px var(--night);animation:appPop .3s ease}
+.stepText{min-height:3em;line-height:1.45}
+.belt{position:relative;flex:1;border-bottom:6px dashed var(--night);height:60px;overflow:hidden}
+.belt span{display:block;width:46px;position:absolute;bottom:0;right:0;animation:convey .8s ease-out}
+.belt svg{display:block}
+.meters{height:62px;display:flex;align-items:end;gap:4px}
+.meters i{background:#8c74dc;width:11px;border:2px solid var(--night);animation:readMeter .36s ease-out;transform-origin:bottom}
+.glyph{font:700 2.8rem Inter;margin-left:auto}
+@keyframes appPop{50%{transform:translateY(-5px)}}
+@keyframes convey{from{right:100%}}
+@keyframes readMeter{from{transform:scaleY(.1)}}
+@media(max-width:1080px){
+ .desktop{grid-template-columns:43% 52%}
+ .inside{padding:20px}
+ #shortcuts{gap:17px 2%}
+ #shortcuts span{font-size:.81rem}
+ #appWindow button{padding-inline:12px}
+}
+@media(max-width:850px){
+ .desktop{display:block;max-width:620px;padding-block:60px clamp(108px,23vw,184px)}
+ .deskNote{margin:14px 0 19px;font-size:1.4rem}
+ #labTitle{font-size:clamp(2.2rem,9.2vw,3.1rem)}
+ #shortcuts{gap:10px 2%;margin:0 -3px 24px}
+ #shortcuts button{padding:7px 0;gap:6px}
+ #shortcuts span{font-size:clamp(.75rem,2.6vw,.92rem)}
+ #shortcuts svg{width:clamp(44px,10vw,65px)}
+ .inside{min-height:0}
+ .contactSheet span{min-height:1.3em}
+ #appWindow{box-shadow:4px 5px 0 #130f2b,0 20px 44px #0e0b2f5c}
+ .contactSheet span{font-size:clamp(.72rem,2.7vw,.86rem)}
+}
+@media(max-width:525px){
+ .desktop{padding-top:40px}
+ .contactSheet span{min-height:2.5em}
+ .titleBar{font-size:.84rem;padding:5px 9px;gap:8px}
+ .inside{padding:18px 15px}
+ #appName{font-size:1.52rem}
+ #appDesc{font-size:.92rem;line-height:1.4;margin-top:9px}
+ .appFoot{font-size:.78rem}
+ #playground{font-size:.92rem;gap:14px}
+ #appWindow button{font-size:.86rem;padding-inline:10px}
+ .contactSheet{gap:7px}
+ .contactSheet span{font:700 .71rem/1.29 DM;letter-spacing:-.035em}
+ .response{font-size:.9rem;padding:10px;gap:10px}
+ .choices{gap:8px}
+ .flow span{font-size:.8rem}
+}
+@media(max-width:370px){
+ #shortcuts span{font-size:.7rem}
+ #appWindow button{font-size:.8rem;padding-inline:7px}
+ .contactSheet span{font-size:.67rem}
+ .appFoot{gap:7px}
+}
